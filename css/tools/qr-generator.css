@@ -1,0 +1,177 @@
+/* QR Code Generator Tool Styles */
+
+.qr-tool-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.95fr);
+    gap: 24px;
+    align-items: start;
+}
+
+.qr-controls-card,
+.qr-preview-card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.qr-mode-tabs {
+    display: inline-flex;
+    gap: 6px;
+    padding: 4px;
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    align-self: flex-start;
+}
+
+.qr-tab-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 7px;
+    background: transparent;
+    color: var(--text-secondary);
+    font-family: inherit;
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.qr-tab-btn:hover {
+    color: var(--text-primary);
+}
+
+.qr-tab-btn.active {
+    background-color: var(--text-primary);
+    color: var(--bg-primary);
+}
+
+.qr-textarea {
+    resize: vertical;
+    min-height: 108px;
+    line-height: 1.5;
+}
+
+.qr-wifi-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.qr-checkbox-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    height: 44px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    cursor: pointer;
+    user-select: none;
+}
+
+.qr-checkbox-label input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--primary);
+    cursor: pointer;
+}
+
+.qr-options-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border-color);
+}
+
+.qr-color-field {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 12px;
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    height: 44px;
+}
+
+.qr-color-field input[type="color"] {
+    width: 28px;
+    height: 28px;
+    border: none;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+}
+
+.qr-color-hex {
+    font-family: 'Geist Mono', monospace;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.qr-preview-stage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 280px;
+    padding: 24px;
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+}
+
+.qr-preview-stage canvas {
+    max-width: 260px;
+    max-height: 260px;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.qr-empty-state {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.qr-meta-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: 'Geist Mono', monospace;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+}
+
+.qr-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.qr-actions button {
+    flex: 1 1 130px;
+    padding: 10px 14px;
+    font-size: 0.875rem;
+}
+
+.qr-actions button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    transform: none;
+}
+
+@media (max-width: 860px) {
+    .qr-tool-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+    .qr-options-grid {
+        grid-template-columns: 1fr;
+    }
+}

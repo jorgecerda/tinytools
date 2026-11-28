@@ -582,7 +582,7 @@ body {
 }
 
 /* Category Colors */
-.math-color, .pdf-color, .text-color, .network-color {
+.math-color, .pdf-color, .text-color, .network-color, .media-color, .util-color {
     background-color: var(--bg-secondary);
     color: var(--text-primary);
     border: 1px solid var(--border-color);

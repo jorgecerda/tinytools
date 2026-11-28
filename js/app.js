@@ -55,6 +55,16 @@ const TOOLS_REGISTRY = {
         description: 'Remove background from photos and product images 100% locally in your browser with zero server uploads.',
         modulePath: './tools/bg-remover.js'
     },
+    'qr-code-generator': {
+        title: 'QR Code Generator',
+        description: 'Create custom QR codes for URLs, text, and Wi-Fi networks with instant PNG and SVG downloads. 100% local, never expires.',
+        modulePath: './tools/qr-generator.js'
+    },
+    'image-compressor-converter': {
+        title: 'Image Compressor & Converter',
+        description: 'Compress, resize, and convert images to WebP, JPEG, or PNG in bulk 100% locally in your browser.',
+        modulePath: './tools/image-compressor.js'
+    },
     'request-new-tool': {
         title: 'Request New Tool',
         description: 'Describe the tool you want to see added to tinytools.',
